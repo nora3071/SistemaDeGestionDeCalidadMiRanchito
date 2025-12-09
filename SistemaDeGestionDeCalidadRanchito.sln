@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36616.10 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SistemaDeGestionDeCalidadRanchito", "SistemaDeGestionDeCalidadRanchito\SistemaDeGestionDeCalidadRanchito.csproj", "{D7A0796F-78F1-442F-834D-EAD68F0D1F58}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D7A0796F-78F1-442F-834D-EAD68F0D1F58}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D7A0796F-78F1-442F-834D-EAD68F0D1F58}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D7A0796F-78F1-442F-834D-EAD68F0D1F58}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D7A0796F-78F1-442F-834D-EAD68F0D1F58}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {80BB9744-AA52-4933-8EAA-3F590456D7A8}
+	EndGlobalSection
+EndGlobal
