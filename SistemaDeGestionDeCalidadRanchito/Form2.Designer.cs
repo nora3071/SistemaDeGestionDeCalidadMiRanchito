@@ -70,7 +70,7 @@
             this.txtPassword.Size = new System.Drawing.Size(398, 50);
             this.txtPassword.TabIndex = 2;
             this.txtPassword.TextAlignment = System.Windows.Forms.HorizontalAlignment.Left;
-            this.txtPassword.UseSystemPasswordChar = false;
+            this.txtPassword.UseSystemPasswordChar = true;
             // 
             // foxLabel1
             // 
